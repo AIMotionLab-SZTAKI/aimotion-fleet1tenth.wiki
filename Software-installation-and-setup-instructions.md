@@ -1,3 +1,4 @@
+# Installation
 ## Command PC setup
 The first step is to install Ubuntu 20.04 and ROS noetic onto the computer. For help check out:
 - [Ubuntu 20.04 installation](https://releases.ubuntu.com/20.04/)
@@ -25,3 +26,22 @@ This command will open a chooser dialog from which developers can choose which v
 > Note: The chooser collects the available vehicle's form the `configuration.yaml` files. Make sure to add a new vehicle to this configuration before trying to call the installer.
 
 > Note: The package does not check if the onboard software stack is up to date. Make sure to call the installer function if the code has been modified.
+# Setup fleet configuration
+After successfull installation `fleet1tenth` need to be configured with the current setup. Create a `configuration.yaml` file inside the `aimotion-fleet1tenth/fleet1tenth/scripts/config` directory for the package. This condig file will be read by the package at each startup. An commented example is given to outline the required parameters.
+```
+# ROS configuration data
+ROS_MASTER_URI: 192.168.1.77 # enables the system to run roscore on an external computer, set to the command PC's IP otherwise
+                             # if changed the setup_workspace.sh needs to be called for fleet1tenth and the onboard stack must be reinstalled
+ 
+
+
+# OptiTrack server IP for mocap position data
+OPTITRACK_SERVER_IP: 192.168.1.141
+
+# System frequency: frequency of the controllers/state observers on the vehicle
+FREQUENCY: 25.0 # [Hz]
+
+vehicles: # list all the fleet vehicles
+    ...
+```
+To add vehicles to the configuration file check [[Working with F1TENTH vehicles]]
