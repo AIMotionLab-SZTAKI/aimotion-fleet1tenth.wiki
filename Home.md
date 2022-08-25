@@ -4,5 +4,5 @@
 - [[Software installation and setup instructions]]
 - [[Working with the F1/10 vehicles]]
 - [[Simulation environment]]
-- [[Tutorials]
+- [[Tutorials]]
 - [[TODO]]
