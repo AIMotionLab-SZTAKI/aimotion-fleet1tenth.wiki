@@ -1,1 +1,5 @@
-# TODO list
+- Implement path following controller for `aimotion-f1tenth-system`
+- Implement path planner for `aimotion-f1tenth-system`
+- Create simulation environment integrated into `fleet1tenth`
+- Add tutorials for usage reference
+- Add modelling information
