@@ -22,7 +22,7 @@ The `fleet1tenthpy` package takes care of the onboard software installation. Use
 ```
 $ python3 vehicle_install_stack.py
 ```
-This command will open a chooser dialog from which developers can choose which vehicles they want to install the onboard stack to.
+This command will open a chooser dialog from which developers can select which vehicles they want to install the onboard stack to.
 > Note: The chooser collects the available vehicle's form the `configuration.yaml` files. Make sure to add a new vehicle to this configuration before trying to call the installer.
 
 > Note: The package does not check if the onboard software stack is up to date. Make sure to call the installer function if the code has been modified.
