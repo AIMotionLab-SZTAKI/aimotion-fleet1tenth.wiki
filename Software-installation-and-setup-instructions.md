@@ -30,10 +30,12 @@ This command will open a chooser dialog from which developers can choose which v
 After successfull installation `fleet1tenth` need to be configured with the current setup. Create a `configuration.yaml` file inside the `aimotion-fleet1tenth/fleet1tenth/scripts/config` directory for the package. This condig file will be read by the package at each startup. An commented example is given to outline the required parameters.
 ```
 # ROS configuration data
-ROS_MASTER_URI: 192.168.1.77 # enables the system to run roscore on an external computer, set to the command PC's IP otherwise
-                             # if changed the setup_workspace.sh needs to be called for fleet1tenth and the onboard stack must be reinstalled
- 
+ROS_MASTER_URI: 192.168.1.77 # IP adress of the computer running roscore
+                             # change if you want roscore running on an external computer otherwise same as ROS_IP
+                             # if changed the onboard stack of the vahicles must be reinstalled
 
+ROS_IP: 192.168.1.77 # IP adress of the command PC
+                             
 
 # OptiTrack server IP for mocap position data
 OPTITRACK_SERVER_IP: 192.168.1.141
