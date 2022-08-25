@@ -44,4 +44,4 @@ FREQUENCY: 25.0 # [Hz]
 vehicles: # list all the fleet vehicles
     ...
 ```
-To add vehicles to the configuration file check [[Working with F1TENTH vehicles]]
+To add vehicles to the configuration file check [[Working with the F1TENTH vehicles]]
