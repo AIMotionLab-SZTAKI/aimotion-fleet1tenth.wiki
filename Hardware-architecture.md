@@ -1,4 +1,4 @@
-The AIMotionLab's hardware architecture consists of 3 main compontents that are required if you with to use the `aimotion-fleet1tenth` platform.
+The AIMotionLab's hardware architecture consists of 3 main components that are required if you with to use the `aimotion-fleet1tenth` platform.
 ## OptiTrack motion capture system
 The OptiTrack system is required for the localization of the F1TENTH vehicles. The high precision motion capture cameras are connected to the OptiTrack server PC which is responsible for broadcasting the position of the tracked vehicles' position over the local network.
 ## Command PC:
