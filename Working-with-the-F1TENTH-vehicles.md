@@ -20,7 +20,7 @@ To manage the vehicle via the `aimotion-fleet1tenth` package it need to be added
 ```
 vehicles: # list all the fleet vehicles
   car_01:  # car_id: This name must match the corresponding RigidBody name in Motive
-    IP_ADRESS: 192.168.1.49 # IP adress if the car for SSH connection IMPORTANT: If changed the env.sh file on the vehicle must be adjusted accordingly.
+    IP_ADDRESS: 192.168.1.49 # IP adress if the car for SSH connection IMPORTANT: If changed the env.sh file on the vehicle must be adjusted accordingly.
     USERNAME: "car_01" # SSH connection username
     PASSWORD: "987654" # SSH connection password
     STEERING_GAINS: [0.82879, 0.46146] # gains used for steering angle [radian] to servo input [1] conversion input=angle*STEERING_GAINS[0]+STEERING_GAINS[1]
