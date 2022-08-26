@@ -10,10 +10,10 @@ $ git clone https://github.com/AIMotionLab-SZTAKI/aimotion-fleet1tenth.git
 ```
 The next step is to setup the ROS workspace
 ```
-$ cd aimotion-fleet1tenth/fleet1tenth
-$ ./setup_workspace.sh
+$ cd aimotion-fleet1tenth
+$ source setup_workspace.sh
 ```
-This script also modifies the `.bashrc` file to source the ROS workpace at every startup.
+This script also modifies the `.bashrc` file to source the ROS workspace at every startup.
 ## OptiTrack server PC setup
 Install the Motive software to the server PC. The software is available [here](https://optitrack.com/support/downloads/motive.html)
 
@@ -27,14 +27,14 @@ This command will open a chooser dialog from which developers can select which v
 
 > Note: The package does not check if the onboard software stack is up to date. Make sure to call the installer function if the code has been modified.
 # Setup fleet configuration
-After successfull installation `fleet1tenth` need to be configured with the current setup. Create a `configuration.yaml` file inside the `aimotion-fleet1tenth/fleet1tenth/scripts/config` directory for the package. This condig file will be read by the package at each startup. An commented example is given to outline the required parameters.
+After successful installation `fleet1tenth` need to be configured with the current setup. Create a `configuration.yaml` file inside the `aimotion-fleet1tenth/fleet1tenth/scripts/config` directory for the package. This config file will be read by the package at each startup. An commented example is given to outline the required parameters.
 ```
 # ROS configuration data
 ROS_MASTER_URI: 192.168.1.77 # IP adress of the computer running roscore
                              # change if you want roscore running on an external computer otherwise same as ROS_IP
-                             # if changed the onboard stack of the vahicles must be reinstalled
+                             # if changed the onboard stack of the vehicles must be reinstalled
 
-ROS_IP: 192.168.1.77 # IP adress of the command PC
+ROS_IP: 192.168.1.77 # IP address of the command PC
                              
 
 # OptiTrack server IP for mocap position data
