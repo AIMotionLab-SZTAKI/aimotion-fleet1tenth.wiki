@@ -3,3 +3,4 @@
 - Create simulation environment integrated into `fleet1tenth`
 - Add tutorials for usage reference
 - Add modelling information
+- Add requirements.txt for python modules
