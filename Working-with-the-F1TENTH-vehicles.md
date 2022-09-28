@@ -8,13 +8,13 @@
 
 ![switch](https://user-images.githubusercontent.com/65981382/186635245-3c1335e9-0a79-4d74-ab74-2372d65a101a.png)
 
-The red LED should light up. The vehicle's computer will automatically connect to the lab's Wifi network.
+The red LED will light up. The onboard computer of the vehicle should connect to the same network that the OptiTrack server and the control PC uses. Help for the configuration is available [here](https://f1tenth.org/build.html).
 
 ## Add vehicle to fleet
 To manage the vehicle via the `aimotion-fleet1tenth` package it need to be added to the fleet. The following steps describe how to add a new car to the fleet.
-1. Place OptiTrack markers on the vehicle in an unique configuration
+1. Place OptiTrack markers on the vehicle in a unique configuration.
 
-2. Define a RigidBody from these markers in the Motive software running on the OptiTrack server PC. Make sure that the name of the defined RigidBody is a valid ROS name as it will be used later as the unique identifier of the vehicle.
+2. Define a RigidBody from these markers in the Motive software running on the OptiTrack server PC. Make sure that the name of the defined RigidBody is a valid ROS name, as it will be used later as the unique identifier of the vehicle.
 
 3. Update the `configuration.yaml` file inside the `aimotion-fleet1tenth/fleet1tenth/scripts/config` folder. A commented example is given as reference.
 ```
