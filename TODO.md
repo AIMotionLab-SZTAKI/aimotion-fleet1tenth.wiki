@@ -1,6 +1,6 @@
-- Implement path following controller for `aimotion-f1tenth-system`
-- Implement path planner for `aimotion-f1tenth-system`
-- Create simulation environment integrated into `fleet1tenth`
-- Add tutorials for usage reference
-- Add modelling information
-- Add requirements.txt for python modules
+## Upcoming projects:
+- Integrated multi-vehicle simulations
+- Onboard path-planning
+- Tutorial scripts for reference
+- Modelling details -> Thesis
+- Finalize python dependencies > requirements.txt
