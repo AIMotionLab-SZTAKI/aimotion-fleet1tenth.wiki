@@ -3,5 +3,5 @@
 - [[Software installation and setup instructions]]
 - [[Working with the F1TENTH vehicles]]
 - [[Simulation environment]]
-- [[Tutorialsand exmaples]]
+- [[Tutorials and exmaples]]
 - [[Planned extensions]]
