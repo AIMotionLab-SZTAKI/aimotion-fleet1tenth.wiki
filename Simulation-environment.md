@@ -3,8 +3,10 @@ The `aimotion-fleet1tenth` package is equipped with a powerful simulator tool th
 ## Vehicle model
 The simulation environment of the package uses a dynamic single track model extended with linear tire model and a drivetrain model to describe the motion of the F1TENTH vehicle:
 
-<img src="https://user-images.githubusercontent.com/65981382/203742074-1b82b5b4-fdec-421d-a663-1028efae195b.png" width="400" />
-<img align="right" src="https://user-images.githubusercontent.com/65981382/203742171-12722ccf-3b18-4f6a-aad0-1a67d84f718f.png" width="500" />
+<img align="center" src="https://user-images.githubusercontent.com/65981382/203742074-1b82b5b4-fdec-421d-a663-1028efae195b.png" width="400" />
+
+
+<img align="center" src="https://user-images.githubusercontent.com/65981382/203742171-12722ccf-3b18-4f6a-aad0-1a67d84f718f.png" width="500" />
 
 This model has been developed specifically for the F1TENTH vehicle platform to give a precise representation. The model parameters are:
 <p align="center">
