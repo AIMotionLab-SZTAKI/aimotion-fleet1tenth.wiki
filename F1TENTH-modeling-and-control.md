@@ -8,4 +8,10 @@ Where the model parameters are:
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/65981382/203745719-36358b0d-df0d-455a-9dae-dc325a7345de.png">
 </p>
-Further information about the construction of the model can be found in [this](https://google.com) paper
+
+Further information about the construction of the model and estimation of the parameters can be found in [Kristóf Floch. “Model-based motion control of the F1TENTH autonomous electrical
+vehicle”. BSc Thesis. Budapest University of Technology of Economics, 2022.](https://sztakimtahu-my.sharepoint.com/:b:/g/personal/flochkristof_sztaki_hu/Edp2bryofiFMjcDlLG2qkWQBkmBxWj6eTtPQMLaZchni1w?e=YRlo7X)
+
+# Path-following control
+Based on the obtained vehicle model, a discrete-time LPV-LQR controller has been designed for the cars, that provide accurate trajectory tracking. The implementations of the control algorithms are located in the `aimotion-f1tenth-system/src/control` package. The theoretical background of the path following control is also outlined in the reviously mentioned [BSc thesis](https://sztakimtahu-my.sharepoint.com/:b:/g/personal/flochkristof_sztaki_hu/Edp2bryofiFMjcDlLG2qkWQBkmBxWj6eTtPQMLaZchni1w?e=YRlo7X).
+
