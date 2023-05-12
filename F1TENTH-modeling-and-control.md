@@ -8,4 +8,4 @@ Where the model parameters are:
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/65981382/203745719-36358b0d-df0d-455a-9dae-dc325a7345de.png">
 </p>
-Further information about the construction of the model can be found in the following paper: [Kristóf Floch. _Model-based motion control of the F1TENTH autonomous electrical vehicle_. BSc Thesis. Budapest University of Technology and Economics, 2022](www.google.com)
+Further information about the construction of the model can be found in [this](https://google.com) paper
