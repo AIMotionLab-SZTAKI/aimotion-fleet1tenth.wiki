@@ -5,4 +5,4 @@
 - [[F1TENTH modeling and control]]
 - [[Simulation environment]]
 - [[Tutorials and examples]]
-- [[Planned extensions]]
+- [[Software architecture]]
