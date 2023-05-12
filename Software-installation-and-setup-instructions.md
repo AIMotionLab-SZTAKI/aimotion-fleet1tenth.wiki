@@ -36,8 +36,8 @@ $ pip install numpy scipy pyyaml
 ```
 or alternatively, on Python2.7 (ROS melodic), the Ubuntu package manager can be used
 ```
-$ sudo apt install scipy-python
-$ sudo apt install numpy-python
+$ sudo apt install python-scipy
+$ sudo apt install python-numpy
 $ sudo apt install python-yaml
 ```
 
