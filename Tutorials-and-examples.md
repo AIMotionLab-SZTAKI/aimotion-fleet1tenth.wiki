@@ -1,5 +1,14 @@
 This section of the documentation gives an overview of the basic usage of the `aimotion-fleet1tenth` package.
 
+## Remote control of vehicles
+TODO
+## State-logging
+TODO
+## Trajectory-tracking
+TODO
+## Simulation studies
+TODO
+
 ## Fundamentals
 While the ROS ecosystem has several useful tools and advantages such as communication and networking protocols, the utilization can be cumbersome, especially if we wish to run multiple vehicles simultaneously. Therefore, an important aim of the `fleet1tenthpy` Python API of the package is to simplify the usage: instead of mulitple SSH connections and command line interfaces, the high level control tasks can be carried out from one single Python script.
 
